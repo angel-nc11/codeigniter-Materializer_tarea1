@@ -22,3 +22,13 @@ $routes->post('/cursos/store', 'CursoController::store');
 $routes->get('/cursos/edit/(:num)', 'CursoController::edit/$1');
 $routes->post('/cursos/update/(:num)', 'CursoController::update/$1');
 $routes->get('/cursos/delete/(:num)', 'CursoController::delete/$1');
+
+/**
+ * Rutas para Asignacion
+ */
+$routes->get('/asignaciones', 'AsignacionController::index');
+$routes->get('/asignaciones/create', 'AsignacionController::create');
+$routes->post('/asignaciones/store', 'AsignacionController::store');
+$routes->get('/asignaciones/edit/(:num)', 'AsignacionController::edit/$1');
+$routes->post('/asignaciones/update/(:num)', 'AsignacionController::update/$1');
+$routes->get('/asignaciones/delete/(:num)', 'AsignacionController::delete/$1');

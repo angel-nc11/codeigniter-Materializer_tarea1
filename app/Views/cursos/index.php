@@ -13,15 +13,16 @@
               <ul id="nav-mobile" class="right hide-on-med-and-down">
                 <li><a href="<?= site_url('alumnos') ?>">Alumnos</a></li>
                 <li><a href="<?= site_url('cursos') ?>">Cursos</a></li>
+                 <li><a href="<?= site_url('asignaciones') ?>">Asignaciones</a></li>
               </ul>
         </nav>
 
 
     <div class="container">
-    <h4><?php
+    <h4>
+    <?php
 
 use App\Models\CursoModel;
-
  echo $titulo ?></h4>
     <a class="btn waves-effect" href="<?= site_url('cursos/create') ?>">➕ Nuevo Curso</a>
     <table class="striped highlight responsive-table">

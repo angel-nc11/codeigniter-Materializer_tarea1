@@ -3,7 +3,8 @@
 namespace App\Controllers;
 
 use App\Models\AlumnoModel;
-use CodeIgniter\Controller;
+use CodeIgniter\Controller; 
+use App\Models\CursoModel;
 
 class AlumnoController extends Controller
 {
@@ -69,4 +70,19 @@ class AlumnoController extends Controller
         $this->alumnoModel->delete($id);
         return redirect()->to('/alumnos');
     }
+
+
+public function asignarCurso()
+{
+    $alumnoModel = new AlumnoModel();
+    $cursoModel = new CursoModel();
+
+    $data['alumnos'] = $alumnoModel->findAll();
+    $data['cursos'] = $cursoModel->findAll(); // para el modal
+
+    return view('alumnos', $data);
+}
+
+
+
 }
